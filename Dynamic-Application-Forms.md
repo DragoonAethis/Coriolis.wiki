@@ -11,7 +11,8 @@ The form above would show up as:
 
 Rules:
 
-- Fields must be separated with a pipe character (`|`).
+- Lines starting with a hash (`#`) are comments. Empty lines are ignored.
+- Values must be separated with a pipe character (`|`). At least 2 values must be specified in a line to be parsed as a dynamic field.
 - The first block is the internal form field identifier, which may contain only lowercase letters and underscores (`_`).
 - The second block is the human-readable label shown in the form. This is also used while saving the form output into the application.
 - The third block is optional and contains the help text to be shown under a given form field.

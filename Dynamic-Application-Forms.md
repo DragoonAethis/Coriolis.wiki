@@ -1,23 +1,40 @@
 When defining Application Types, you can create a dynamic form using a template:
 
 ```
-field_id|Human-readable label
-next_field|Another human-readable label|Optional help text
+field_id|text|Human-readable label
+next_field|text|Another human-readable label|help:Optional help text
 ```
 
-The form above would show up as:
+Form fields for contact details and optional notes are always added. The form field set above would show up as:
 
 ![Rendered form screenshot](https://raw.githubusercontent.com/DragoonAethis/Coriolis/main/docs/images/DynamicForms.png)
 
-Rules:
+
+## Rules
 
 - Lines starting with a hash (`#`) are comments. Empty lines are ignored.
 - Values must be separated with a pipe character (`|`). At least 2 values must be specified in a line to be parsed as a dynamic field.
-- The first block is the internal form field identifier, which may contain only lowercase letters and underscores (`_`).
-- The second block is the human-readable label shown in the form. This is also used while saving the form output into the application.
-- The third block is optional and contains the help text to be shown under a given form field.
-- Fourth block onwards is currently ignored, but may be used in the future.
+- The first value is the internal form field identifier, which may contain only lowercase letters and underscores (`_`) and must be unique within a given form.
+- The second value is the field type - see below for a list of supported types.
+- The third block is the human-readable label shown in the form. This is also used while saving the form output into the application.
+- Fourth block onwards are "extras" - some field types use them for extra functionality.
 - All dynamic fields are currently marked as "required".
+
+
+## Types and Extras
+
+### `text`
+
+Adds a plain text field to the form.
+
+### All types
+
+For all types, the following extras are supported:
+
+- `help:Help label content` - adds a help text under the form field.
+
+
+## Saved Output
 
 The form above, once submitted, would save the following content:
 

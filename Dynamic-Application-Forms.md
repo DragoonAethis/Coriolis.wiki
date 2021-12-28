@@ -5,6 +5,10 @@ field_id|Human-readable label
 next_field|Another human-readable label|Optional help text
 ```
 
+The form above would show up as:
+
+![Rendered form screenshot](https://raw.githubusercontent.com/DragoonAethis/Coriolis/main/docs/images/DynamicForms.png)
+
 Rules:
 
 - Fields must be separated with a pipe character (`|`).

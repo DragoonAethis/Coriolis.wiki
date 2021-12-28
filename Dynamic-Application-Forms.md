@@ -18,21 +18,20 @@ Form fields for contact details and optional notes are always added. The form fi
 - The second value is the field type - see below for a list of supported types.
 - The third block is the human-readable label shown in the form. This is also used while saving the form output into the application.
 - Fourth block onwards are "extras" - some field types use them for extra functionality.
-- All dynamic fields are currently marked as "required".
 
 
 ## Types and Extras
 
 ### `text`
 
-Adds a plain text field to the form.
+Adds a plain text field to the form. Does not support any additional extras.
 
 ### All types
 
 For all types, the following extras are supported:
 
 - `help:Help label content` - adds a help text under the form field.
-
+- `required:0` - determines whenever a field is required. Must be `0` or `1`.
 
 ## Saved Output
 

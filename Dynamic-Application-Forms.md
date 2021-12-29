@@ -26,6 +26,12 @@ Form fields for contact details and optional notes are always added. The form fi
 
 Adds a plain text field to the form. Does not support any additional extras.
 
+### `choices`
+
+Adds a selection box. Requires an extra, `choices`, where available semicolon-separated choices are listed.
+
+Example: `flavor|choices|Favorite ice cream flavor?|choices:Vanilla;Banana;Chocolate`
+
 ### All types
 
 For all types, the following extras are supported:

@@ -14,7 +14,7 @@ Form fields for contact details and optional notes are always added. The form fi
 
 - Lines starting with a hash (`#`) are comments. Empty lines are ignored.
 - Values must be separated with a pipe character (`|`). At least 2 values must be specified in a line to be parsed as a dynamic field.
-- The first value is the internal form field identifier, which may contain only lowercase letters and underscores (`_`) and must be unique within a given form.
+- The first value is the internal form field identifier, which may contain only lowercase letters and underscores (`_`) and must be unique within a given form. `name`, `email`, `phone` and `notes` are not valid identifiers and will be ignored.
 - The second value is the field type - see below for a list of supported types.
 - The third block is the human-readable label shown in the form. This is also used while saving the form output into the application.
 - Fourth block onwards are "extras" - some field types use them for extra functionality.

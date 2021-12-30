@@ -27,6 +27,18 @@ Form fields for contact details and optional notes are always added. The form fi
 
 Adds a plain text field to the form. Does not support any additional extras.
 
+### `email`
+
+Same as `text`, but validates that the field contains a valid e-mail address.
+
+### `phone`
+
+Same as `text`, but validates that the field contains a valid phone number.
+
+### `checkbox`
+
+Renders a checkbox. Useful for age gating and mandatory acknowledgements.
+
 ### `choices`
 
 Adds a selection box. Requires an extra, `choices`, where available semicolon-separated choices are listed.
@@ -39,6 +51,7 @@ For all types, the following extras are supported:
 
 - `help:Help label content` - adds a help text under the form field.
 - `required:0` - determines whenever a field is required. Must be `0` or `1`.
+
 
 ## Saved Output
 

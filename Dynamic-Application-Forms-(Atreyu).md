@@ -1,3 +1,5 @@
+**Note:** These are old-style dynamic forms which are no longer in use after Atreyu.
+
 When defining Application Types, you can create a dynamic form using a template:
 
 ```

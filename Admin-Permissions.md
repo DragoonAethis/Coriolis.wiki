@@ -1,7 +1,10 @@
 Coriolis is based on [Django](https://www.djangoproject.com/), and so inherits its convenient user permission system.
 
-- In the Admin Panel, visit any User page and take a look at User Permissions.
+![image](https://github.com/user-attachments/assets/c4461e86-fb23-425a-963a-ee80f69db046)
+
+- In the Admin Panel, visit any User page and take a look at User Permissions (screenshot above).
 - Each of these grants access to functionality either in Django's Admin Panel, or in the application frontend (listed below).
+- To access the Admin Panel in the first place, you must have the "Is Staff" flag. In addition, "Superusers" always have all permissions.
 - All permissions **are global (instance-wide)**, not per-event.
 - Each Admin Panel object can be Added, Changed, Deleted or just Viewed (read-only).
 - Adding or Changing some objects requires you to grant additional View or Change permissions on related objects (otherwise, the search/autocomplete fields will not work on their admin pages):
